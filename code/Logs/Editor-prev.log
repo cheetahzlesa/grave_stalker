@@ -1,0 +1,754 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 14444)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 4960)
+VBCSCompiler prewarm took 56.58 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.7/respin/6000.7.1f1-618ebe43abe6' branch; Version is '6000.7.1f1 (d6f3d73be958) revision 14087127'; Using compiler version '195136248'; Build Type 'Release'
+OS: 'Windows 10  (10.0.19045) 64bit Professional' Language: 'sk' Physical Memory: 98203 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-20T06:24:22Z
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-admin" at "2026-12-20T06:24:22.1352951Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12312, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              ec61a8e362754170b9ffe742cf3d0b55
+  Correlation Id:          75620ca68c097910b8ec38bfd6c5d8d2
+  External correlation Id: 1648254231396799785
+  Machine Id:              p3Pcutipiub+sssPITjewOMuOLA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-admin" (connect: 0.00s, validation: 0.00s, handshake: 0.20s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-admin-notifications" at "2026-12-20T06:24:22.3420171Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token RfP6r0FyP4...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 7972358543250-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.21s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Unity.exe
+-projectpath
+C:\Users\admin\Desktop\school\GraveStalker\GraveStalker
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-admin
+-hubSessionId
+60b32dea-b942-421b-adf4-b522738f2e16
+-accessToken
+(hidden)
+Successfully changed project path to: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker
+C:/Users/admin/Desktop/school/GraveStalker/GraveStalker
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-entities-archetype-allocator-budget=16777216"
+    "memorysetup-entities-query-allocator-budget=16777216"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [14644]  Target information:
+
+Player connection [14644]  * "[IP] 192.168.0.101 [Port] 55504 [Flags] 2 [Guid] 3204367020 [EditorId] 3204367020 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2E3GTE2) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [14644]  * "[IP] 100.83.176.71 [Port] 55504 [Flags] 2 [Guid] 3204367020 [EditorId] 3204367020 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-2E3GTE2) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [14644] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [14644] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-2460" after 0.0 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: d91e274d697642c8b4417b1609809315
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/admin/Desktop/school/GraveStalker/GraveStalkerSerialized file "ProjectSettings/AudioManager.asset" contains a AudioManager object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Serialized file "ProjectSettings/DynamicsManager.asset" contains a PhysicsManager object at version 10, below the supported minimum (13). Open and re-save the file to upgrade.
+Unity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 3.11 ms, found 0 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.7.1f1 (d6f3d73be958)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/admin/Desktop/school/GraveStalker/GraveStalker/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4070 Ti
+[D3D12 Device Filter] Driver Version: 32.0.16.1088
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 11996 MB
+[D3D12 Device Filter] Processor Count: 12
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Ti (ID=0x2782)
+    Vendor:          NVIDIA
+    VRAM:            11996 MB
+    App VRAM Budget: 11228 MB
+    Driver:          32.0.16.1088
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56460
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+[HubClient] Got a services token from the services gateway in 0.4 seconds, 3.5 seconds after Hub sent the access token
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+[Licensing::Client] Successfully resolved entitlement details
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.7.1f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Registered in 1.020710 seconds.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-GraveStalker
+Package Manager log level set to [2]
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.419 seconds
+Domain Reload Profiling: 7598ms
+	BeginReloadAssembly (585ms)
+		CreateAndSetChildDomain (17ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (303ms)
+	initialDomainReloadingComplete (1363ms)
+	LoadAllAssembliesAndSetupDomain (2917ms)
+		LoadAssemblies (570ms)
+		TypeCache.Refresh (2593ms)
+			TypeCache.ScanAssembly (2213ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (2421ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (291ms)
+			ProcessInitializeOnLoadAttributes (110ms)
+			ProcessInitializeOnLoadMethodAttributes (427ms)
+	Serialization: 95ms
+		Read: 95ms, 3685225 bytes
+		Write: 0ms, 0 bytes
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 78 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@17.0.4 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.animation@0bf836de67c4)
+    com.unity.2d.aseprite@7.0.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.aseprite@6cc81ed7b96c)
+    com.unity.2d.physics@1.2.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.physics@9787bfeaafc6)
+    com.unity.2d.psdimporter@16.0.3 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.psdimporter@965ce805bb30)
+    com.unity.2d.spriteshape@17.0.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.spriteshape@14c66a85a681)
+    com.unity.2d.tilemap.extras@10.0.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.tilemap.extras@8449631a341d)
+    com.unity.2d.tooling@5.0.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.tooling@db073d59ccd2)
+    com.unity.ai.assistant@2.23.0-pre.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.ai.assistant@b3e9736707ce)
+    com.unity.ai.inference@2.6.1 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.ai.inference@9a123aee5df7)
+    com.unity.ai.navigation@2.0.17 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.ai.navigation@bb03111bde40)
+    com.unity.collab-proxy@2.15.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.collab-proxy@a8ed216c148f)
+    com.unity.ide.rider@3.1.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.ide.rider@d0848de07c73)
+    com.unity.ide.visualstudio@2.0.29 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.ide.visualstudio@42af3a235209)
+    com.unity.pipeline@1.2.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.pipeline@e6fdfce1aed4)
+    com.unity.visualscripting@1.9.13 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.visualscripting@f7fc8a0b602c)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.dt.app-ui@2.3.3 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.dt.app-ui@289b962ff437)
+    com.unity.2d.common@16.0.2 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.common@bae9d2d557e8)
+    com.unity.searcher@4.9.5 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.searcher@a463122f2c00)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.sprite@f615b6c0cf4a)
+    com.unity.2d.tilemap@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.2d.tilemap@cda6503ea02c)
+    com.unity.inputsystem@6.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.inputsystem@4c49d908688c)
+    com.unity.render-pipelines.universal@17.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.render-pipelines.universal@247aa70ceb10)
+    com.unity.test-framework@1.9.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.test-framework@952f6b43970a)
+    com.unity.timeline@6.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.timeline@535494c73ba3)
+    com.unity.ugui@2.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.ugui@9bb0eab91bef)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.localizationruntime@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.localizationruntime)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.smartstrings@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.smartstrings)
+    com.unity.modules.spritemask@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.spritemask)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.1 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.ext.nunit@f6178be85c6e)
+    com.unity.render-pipelines.core@17.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.render-pipelines.core@a871c6935568)
+    com.unity.shadergraph@17.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.shadergraph@1d84b66c6adc)
+    com.unity.render-pipelines.universal-config@17.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.render-pipelines.universal-config@767fc04a69c2)
+    com.unity.burst@2.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.collections@6.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.collections@6d25d07c5a2e)
+    com.unity.mathematics@1.4.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.graph-authoring@9d7c80967034)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.profiling.core@9f367c25a5d3)
+    com.unity.test-framework.performance@6.7.0 (location: C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\PackageCache\com.unity.test-framework.performance@df7918ed21f5)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.02 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/admin/Desktop/school/GraveStalker/GraveStalker
+ExitCode: 0 Duration: 4s351ms
+[1441/1912  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1904/1912  3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MapGenerator.cs(19,20): warning UAC1009: Field 'gridHandler' uses an unsupported type 'MapGenerator.Grid[*,*]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.7/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\Scripts\MapGenerator.cs(29,34): warning UAC1015: Field 'MaxTileCounts' is a dictionary type 'System.Collections.Generic.Dictionary<MapGenerator.Grid, int>' but is missing [SerializeField]. Unity's dictionary serialization backend skips dictionary fields without [SerializeField], even when the field is public. Add [SerializeField] to serialize this field, or [NonSerialized] to make the intent explicit. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/Manual/script-serialization-analyzer.html#uac1015)
+*** Tundra build success (4.25 seconds), 2 items updated, 1912 evaluated
+Assets\Scripts\MapGenerator.cs(19,20): warning UAC1009: Field 'gridHandler' uses an unsupported type 'MapGenerator.Grid[*,*]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.7/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\Scripts\MapGenerator.cs(29,34): warning UAC1015: Field 'MaxTileCounts' is a dictionary type 'System.Collections.Generic.Dictionary<MapGenerator.Grid, int>' but is missing [SerializeField]. Unity's dictionary serialization backend skips dictionary fields without [SerializeField], even when the field is public. Add [SerializeField] to serialize this field, or [NonSerialized] to make the intent explicit. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/Manual/script-serialization-analyzer.html#uac1015)
+AssetDatabase: script compilation time: 6.082306s
+Begin MonoManager ReloadAssembly
+Total cache size 267975376
+Total cache size after purge 267975376, took 00:00:00.6509691
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+Out-of-process importers: 'AudioImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ComputeShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'FBXImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'Mesh3DSImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'NativeFormatImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'PrefabImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'RayTracingShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'ShaderImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextScriptImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TextureImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'TrueTypeFontImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VideoClipImporter' will import out-of-process when Parallel Import is enabled
+Out-of-process importers: 'VisualEffectImporter' will import out-of-process when Parallel Import is enabled
+ADB: OOP importers: queue -1003 composition: TextureImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1001 composition: ComputeShaderImporter, RayTracingShaderImporter, ShaderImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue -1000 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 2 composition: TrueTypeFontImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 100 composition: FBXImporter, Mesh3DSImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 150 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 198 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 199 composition: VisualEffectImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 200 composition: NativeFormatImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1050 composition: TextScriptImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1100 composition: AudioImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1500 composition: PrefabImporter (only the named importers above run OOP; the rest stay in-process)
+ADB: OOP importers: queue 1700 composition: VideoClipImporter (only the named importers above run OOP; the rest stay in-process)
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 252.75 ms, found 7 plugins.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 9.67 ms, found 7 plugins.
+[Pipeline] Pipeline started (HTTP port 7800, protocol transport port 50877)
+[Pipeline] Descriptor written to C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\Library\Pipeline\.unity-pipeline-port
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  6.599 seconds
+Domain Reload Profiling: 12081ms
+	BeginReloadAssembly (467ms)
+		DisableScriptedObjects (74ms)
+		CreateAndSetChildDomain (72ms)
+	RebuildCommonClasses (15ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (167ms)
+	LoadAllAssembliesAndSetupDomain (4804ms)
+		LoadAssemblies (3205ms)
+		TypeCache.Refresh (944ms)
+			TypeCache.ScanAssembly (903ms)
+		AnalyzeDomain (204ms)
+			BuildScriptInfoCaches (200ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (6600ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (7ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (533ms)
+			ProcessInitializeOnLoadAttributes (4214ms)
+			ProcessInitializeOnLoadMethodAttributes (458ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (60ms)
+	Serialization: 284ms
+		Read: 212ms, 138224 bytes
+		Write: 71ms, 169696 bytes
+Starting new worker id: 0 with log in C:/Users/admin/Desktop/school/GraveStalker/GraveStalker/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=4c6ab3c0b68ef954ca2615d1620e4ca1): Total: 39.121 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=26907 ms
+		Asset DB Callback time: managed=461 ms, native=49 ms
+		Scripting: domain reloads=1, domain reload time=5615 ms, compile time=6087 ms, other=0 ms
+		Serialization: total=582.168 ms / 7969.4 KB (read=487.615 ms / 7766.2 KB, write=94.554 ms / 203.2 KB)
+		Project Asset Count: scripts=2519, non-scripts=7350
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 51.910ms
+	ApplyChangesToAssetFolders: 1.238ms
+	Scan: 235.836ms
+	Collect global state as custom dependencies: 13.235ms
+	CategorizeScriptCompilationAssets: 5482.207ms
+	ProcessAssetsWithTransientArtifactChanges: 199.741ms
+	CategorizeAssets: 215.647ms
+	CompileScripts: 6087.080ms
+	ImportOutOfDateAssets: 6973.387ms (6955.558ms without children)
+		UnloadImportedAssets: 0.200ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 3.086ms
+		ImportSchedulerStart: 14.526ms
+	PostProcessAllAssets: 461.095ms
+		MonoPostProcessAllAssets: 460.998ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 374.963ms
+			SyncVS.PostprocessSyncProject 47.010ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 4.379ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.080ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.486ms
+			AssetChangeDetector.OnPostprocessAllAssets 2.021ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.261ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.759ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.608ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.580ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.511ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.439ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.378ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.183ms
+	UnloadStreamsBegin: 3.563ms
+	PersistCurrentRevisions: 0.421ms
+	GenerateScriptTypeHashes: 5.733ms
+	GenerateScriptTypeSerializationHashes: 10.155ms
+	Untracked: 19354.262ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Scanning for USB devices : 4.617ms
+Initializing Unity extensions:
+Unloading 201 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/SampleScene.unity'
+	Deserialize:            25.381 ms
+	Integration:            27.722 ms
+	Integration of assets:  3.701 ms
+	Thread Wait Time:       0.024 ms
+	Total Operation Time:   56.828 ms
+Unloading 11802 unused Assets / (25.9 MB). Loaded Objects now: 12906.
+Memory consumption went from 0.63 GB to 0.61 GB.
+Total: 43.009200 ms (FindLiveObjects: 1.564400 ms CreateObjectMapping: 1.190100 ms MarkObjects: 31.398200 ms  DeleteObjects: 8.420800 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\admin\Desktop\school\GraveStalker\GraveStalker\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/admin/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+Serialization during EditorStartup: 855.58 ms / 26919.6 KB (read 752.95 ms / 26602.3 KB, write 102.63 ms / 317.3 KB)
+	DomainReload: 380.07 ms / 3899.6 KB (read 308.38 ms / 3733.8 KB, write 71.69 ms / 165.7 KB)
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+Worker ready: AssetImportWorkerHW0 0
+[Project] Loading completed in 61.171 seconds
+	Project init time: 				59.003 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.013 seconds
+		Asset Database init time: 		1.219 seconds
+		Global illumination init time: 	0.011 seconds
+		Assemblies load time: 			13.928 seconds
+		Unity extensions init time: 	0.064 seconds
+		Asset Database refresh time: 	39.121 seconds
+	Scene opening time: 			1.838 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797747923226,"processId":2460,"projectLoad":61.1709965,"projectInit":59.0030886,"templateInit":0.0,"packageManagerInit":0.0125411,"assetDatabaseInit":1.219124,"globalIlluminationInit":0.0106904,"assembliesLoad":13.9281735,"unityExtensionsInit":0.0637805,"assetDatabaseRefresh":39.121444,"sceneOpening":1.8378812}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797747923226,"processId":2460,"editorVersion":"6000.7.1f1 (d6f3d73be958)","branch":"6000.7/respin/6000.7.1f1-618ebe43abe6","buildType":"Release","platform":"Windows"}
+[Licensing::Client] Successfully resolved entitlement details
+[INFO ] [relay] relay.startup port=9001 mcpClientPort=9002 editorPid=2460
+[INFO ] [relay] log === RELAY SERVER STARTED === (unity-ai-relay v1.0.12-build.100)
+[INFO ] [relay] log TLS trust: NODE_USE_SYSTEM_CA=on systemCAs=60 bundledCAs=118
+[INFO ] [relay] log Starting relay server...
+[INFO ] [relay] log Command line arguments: ["bun","B:/~BUN/root/relay_win.exe","--relay","--port","9001","--mcp-client-port","9002","--editor-pid","2460","--shutdown-delay","180","--log-dir","C:\\Users\\admin\\Desktop\\school\\GraveStalker\\GraveStalker\\Logs"]
+[INFO ] [relay] log Parsed config: {"port":9001,"mcpClientPort":9002,"editorPid":"2460","shutdownDelaySeconds":180}
+[INFO ] [relay] log Initializing relay components...
+[INFO ] [relay] log Creating RelayEditor...
+[INFO ] [relay] log WebSocket server started
+[INFO ] [relay] log Relay server initialization completed
+[INFO ] [relay] log MCP Client initialized at port: 9002
+[WARN ] [relay] log [shell-env] Shell environment did not contain a PATH variable
+[INFO ] [relay] log Unity MCP Relay server started | Port: 9002 | Endpoints: /mcp/start-server, /mcp/stop-server, /mcp/server-status, /mcp/call-tool
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+[INFO ] [relay] log Unity client connected with ID: editor-2460-t1zfg4 (relay 1.0.12-build.100)
+[INFO ] [relay] connection.established clientId=editor-2460-t1zfg4 port=9001
+Created GICache directory at C:/Users/admin/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.039s, timestamps: [62.572 - 62.611]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "RfP6r0Fy"... (expires: 2026-12-20T08:23:37Z)
+Asset Pipeline Refresh (id=e81bebd425b975d489af523b027f410c): Total: 0.170 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Account API did not become accessible within 30 seconds. This may be due to network issues or editor focus.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+Unity.AI.Toolkit.Accounts.Services.States.ApiAccessibleState/<WaitForCloudProjectSettings>d__4:MoveNext () (at ./Library/PackageCache/com.unity.ai.assistant@b3e9736707ce/Modules/Unity.AI.Toolkit.Accounts/Services/States/ApiAccessibleState.cs:46)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:InvokeMoveNext (object)
+System.Threading.ExecutionContext:RunInternal (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Threading.ExecutionContext:Run (System.Threading.ExecutionContext,System.Threading.ContextCallback,object,bool)
+System.Runtime.CompilerServices.AsyncMethodBuilderCore/MoveNextRunner:Run ()
+System.Threading.Tasks.AwaitTaskContinuation:InvokeAction (object)
+System.Threading.Tasks.AwaitTaskContinuation:RunCallback (System.Threading.ContextCallback,object,System.Threading.Tasks.Task&)
+System.Threading.Tasks.SynchronizationContextAwaitTaskContinuation:Run (System.Threading.Tasks.Task,bool)
+System.Threading.Tasks.Task:FinishContinuations ()
+System.Threading.Tasks.Task:FinishStageThree ()
+System.Threading.Tasks.Task`1<bool>:TrySetResult (bool)
+System.Threading.Tasks.TaskCompletionSource`1<bool>:TrySetResult (bool)
+Unity.AI.Toolkit.EditorTask/<>c__DisplayClass22_0:<WaitForCondition>b__0 () (at ./Library/PackageCache/com.unity.ai.assistant@b3e9736707ce/Modules/Unity.AI.Toolkit.Async/EditorTask.cs:420)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: ./Library/PackageCache/com.unity.ai.assistant@b3e9736707ce/Modules/Unity.AI.Toolkit.Accounts/Services/States/ApiAccessibleState.cs Line: 46)
+
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+Starting new worker id: 1 with log in C:/Users/admin/Desktop/school/GraveStalker/GraveStalker/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 13d0e62721e731a47916713e45e4ef50 - Path: Assets/Cainos/Pixel Art Top Down - Basic/Script/CameraFollow.cs - Importer: PreviewImporter -> (Import Result ID: '1d6388e920cf144481102c59e7e60e8d') in 0.0471602 seconds
+Worker ready: AssetImportWorkerHW1 1
+TrimDiskCacheJob: Current cache size 0mb
+
+[main 2026-12-20T06:26:06.372Z] [node-compile-cache] main: packaged cache enabled (status: enabled, configured: C:\Users\admin\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\node-compile-cache\main, active: C:\Users\admin\AppData\Local\Programs\Microsoft VS Code\5333c1dd67\resources\app\node-compile-cache\main\v24.22.3-x64-c7cbf323)
+[main 2026-12-20T06:26:06.398Z] StorageMainService: creating application shared storage
+[main 2026-12-20T06:26:06.501Z] [shared storage] Creating shared storage database at 'c:\Users\admin\.vscode-shared\sharedStorage\state.vscdb' (wasCreated: false)
+[main 2026-12-20T06:26:06.502Z] [shared storage] Initializing fallback application storage (path: c:\Users\admin\AppData\Roaming\Code\User\globalStorage\state.vscdb)
+[main 2026-12-20T06:26:06.523Z] [shared storage] Fallback application storage initialized with 118 items
+[main 2026-12-20T06:26:08.236Z] update#setState idle
+[main 2026-12-20T06:26:08.282Z] AgentHostProcessManager: agent host started
+[main 2026-12-20T06:26:08.752Z] vscode-file: Refused to load resource c:\Users\admin\AppData\Local\Programs\Microsoft VS Code\8a14f0cc1b\resources\app\extensions\theme-seti\icons\seti.woff from vscode-file: protocol (original URL: vscode-file://vscode-app/c:/Users/admin/AppData/Local/Programs/Microsoft%20VS%20Code/8a14f0cc1b/resources/app/extensions/theme-seti/icons/seti.woff)
+[main 2026-12-20T06:26:09.988Z] [AgentHost:stderr] (node:13816) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+
+(node:372) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+(Use `Code --trace-deprecation ...` to show where the warning was created)
+[main 2026-12-20T06:26:39.482Z] update#setState checking for updates
+[main 2026-12-20T06:26:39.527Z] update#setState idle
+Asset Pipeline Refresh (id=58e06b484357e3846ac06116418e6b51): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=5e5d9d16c93fe3d41a19ad16e43da2e7): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+Asset Pipeline Refresh (id=e1f1a2b9e394c1b4d87de0abb16b9a97): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+Asset Pipeline Refresh (id=22863071421115a4fa4407db7e4c75cf): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=9aa5456842d16054e8d8a0a97dff3f96): Total: 0.009 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker0] Imported GUID: c0191dca282a02e4fbbe5e1df3e6b0c9 - Path: Assets/Cainos/Pixel Art Top Down - Basic/Documentation.url - Importer: PreviewImporter -> (Import Result ID: '33e105d45dd7067dfdce601ee777fdf6') in 0.0482994 seconds
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+Asset Pipeline Refresh (id=495baa49b39a8834a8e0f50350c45c07): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+[Licensing::Client] Successfully resolved entitlement details
+Starting: C:\Program Files\Unity\Hub\Editor\6000.7.1f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/admin/Desktop/school/GraveStalker/GraveStalker
+ExitCode: 0 Duration: 4s93ms
+[1057/1912  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1904/1912  3s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Scripts\MapGenerator.cs(19,20): warning UAC1009: Field 'gridHandler' uses an unsupported type 'MapGenerator.Grid[*,*]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.7/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+
+Assets\Scripts\MapGenerator.cs(29,34): warning UAC1015: Field 'MaxTileCounts' is a dictionary type 'System.Collections.Generic.Dictionary<MapGenerator.Grid, int>' but is missing [SerializeField]. Unity's dictionary serialization backend skips dictionary fields without [SerializeField], even when the field is public. Add [SerializeField] to serialize this field, or [NonSerialized] to make the intent explicit. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/Manual/script-serialization-analyzer.html#uac1015)
+[1906/1912  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 157 defines and 439 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[1907/1912  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 159 defines and 413 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+
+running Unity.Pipeline.CodeGen.MethodReloadInPlaceILPostProcessor
+[1910/1912  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1911/1912  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (4.04 seconds), 6 items updated, 1912 evaluated
+Assets\Scripts\MapGenerator.cs(19,20): warning UAC1009: Field 'gridHandler' uses an unsupported type 'MapGenerator.Grid[*,*]'. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/6000.7/Documentation/Manual/script-serialization-analyzer.html#uac1009)
+Assets\Scripts\MapGenerator.cs(29,34): warning UAC1015: Field 'MaxTileCounts' is a dictionary type 'System.Collections.Generic.Dictionary<MapGenerator.Grid, int>' but is missing [SerializeField]. Unity's dictionary serialization backend skips dictionary fields without [SerializeField], even when the field is public. Add [SerializeField] to serialize this field, or [NonSerialized] to make the intent explicit. Refer to the Serialization rules analyzer reference. (https://docs.unity3d.com/Manual/script-serialization-analyzer.html#uac1015)
+Reloading assemblies after forced synchronous recompile.
+Total cache size 267975376
+Total cache size after purge 267975376, took 00:00:00.5104446
+Begin MonoManager ReloadAssembly
+[Pipeline] Pipeline stopped
+[INFO ] [relay] log Domain reload signal received from client editor-2460-t1zfg4
+[INFO ] [relay] log Client disconnected - blocking and caching for recovery
+[WARN ] [relay] connection.lost clientId=null
+[WARN ] [relay] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[INFO ] [relay] log Auto-shutdown timer started due to client disconnection
+Symbol file LoadedFromMemory is not a mono symbol file
+Symbol file LoadedFromMemory is not a mono symbol file
+Refreshing native plugins compatible for Editor in 13.42 ms, found 7 plugins.
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[Licensing::Client] Successfully resolved entitlement details
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Refreshing native plugins compatible for Editor in 6.02 ms, found 7 plugins.
+[Pipeline] Pipeline started (HTTP port 7801, protocol transport port 51259)
+[Licensing::Client] Error: Code 404 while processing request (status: Found 0 entitlement groups and 0 free entitlements matching requested entitlement ids)
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  5.102 seconds
+Domain Reload Profiling: 7912ms
+	BeginReloadAssembly (1161ms)
+		DisableScriptedObjects (205ms)
+		CreateAndSetChildDomain (483ms)
+	RebuildCommonClasses (16ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (182ms)
+	LoadAllAssembliesAndSetupDomain (1424ms)
+		LoadAssemblies (315ms)
+		TypeCache.Refresh (26ms)
+		AnalyzeDomain (604ms)
+			BuildScriptInfoCaches (599ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (5104ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (393ms)
+			ProcessInitializeOnLoadAttributes (1877ms)
+			ProcessInitializeOnLoadMethodAttributes (392ms)
+			AfterProcessingInitializeOnLoad (13ms)
+		AwakeInstancesAfterBackupRestoration (1132ms)
+	Serialization: 478ms
+		Read: 399ms, 2452744 bytes
+		Write: 79ms, 2601195 bytes
+Refreshing native plugins compatible for Editor in 5.97 ms, found 7 plugins.
+Serialization during DomainReload: 478.80 ms / 4935.5 KB (read 399.09 ms / 2395.3 KB, write 79.71 ms / 2540.2 KB)
+
+Asset Pipeline Refresh (id=0cfcf32e80bba174f92b5b19f5800b48): Total: 13.767 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=5382 ms
+		Asset DB Callback time: managed=586 ms, native=14 ms
+		Scripting: domain reloads=1, domain reload time=2922 ms, compile time=4861 ms, other=0 ms
+		Serialization: total=508.130 ms / 5039.4 KB (read=411.416 ms / 2398.1 KB, write=96.714 ms / 2641.2 KB)
+		Project Asset Count: scripts=2519, non-scripts=7350
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 4.035ms
+	ApplyChangesToAssetFolders: 0.742ms
+	Scan: 11.886ms
+	Collect global state as custom dependencies: 0.203ms
+	OnSourceAssetsModified: 1.175ms
+	ProcessAssetsWithTransientArtifactChanges: 11.257ms
+	CategorizeAssets: 134.651ms
+	CompileScripts: 4860.842ms
+	ImportOutOfDateAssets: 5152.126ms (5138.428ms without children)
+		CollectScriptTypesHashes: 3.905ms
+		ReloadNativeAssets: 1.926ms
+		UnloadImportedAssets: 4.627ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 3.422ms
+		ImportSchedulerStart: 3.669ms
+	PostProcessAllAssets: 589.269ms
+		XRBuildSystem.XRAssetImported 2.399ms
+		MonoPostProcessAllAssets: 585.760ms
+			AssetPostprocessor.OnPostprocessAllAssets 118.902ms
+			AssetReferenceReimportMonitor.OnPostprocessAllAssets 45.324ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 29.395ms
+			SyncVS.PostprocessSyncProject 11.009ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.456ms
+			AssetChangedListener.OnPostprocessAllAssets 7.303ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 3.416ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.706ms
+			GraphRefreshPostprocessor.OnPostprocessAllAssets 2.686ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.459ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 1.792ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.670ms
+			AssetChangeDetector.OnPostprocessAllAssets 1.172ms
+			ResourceTableCollectionPostprocessor.OnPostprocessAllAssets 1.031ms
+			MaterialPostprocessor.OnPostprocessAllAssets 0.996ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.871ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.845ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.844ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.814ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.803ms
+			RoslynAnalyzerAssetWatcher.OnPostprocessAllAssets 0.659ms
+			SkillsProjectAssetPostprocessor.OnPostprocessAllAssets 0.598ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.565ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.552ms
+			ModelAssetProcessor.OnPostprocessAllAssets 0.549ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 0.520ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.519ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.519ms
+			AssetProcessor.OnPostprocessAllAssets 0.484ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.464ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.450ms
+			SpritePostProcess.OnPostprocessAllAssets 0.410ms
+			AssetEvents.OnPostprocessAllAssets 0.398ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.387ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.351ms
+			PostProcessor.OnPostprocessAllAssets 0.334ms
+			PhysicsAreaSpritePostprocessor.OnPostprocessAllAssets 0.332ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.330ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.320ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.318ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.252ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.231ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.220ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.215ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.211ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.209ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.203ms
+			TextCoreAssetPostprocessor.OnPostprocessAllAssets 0.198ms
+			Postprocessor.OnPostprocessAllAssets 0.194ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.166ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.165ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.125ms
+			TrackSelectedAssetsProcessor.OnPostprocessAllAssets 0.097ms
+	PostAssetChangesProfiler: 10.043ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.612ms
+	PersistCurrentRevisions: 0.392ms
+	GenerateScriptTypeHashes: 7.133ms
+	GenerateScriptTypeSerializationHashes: 12.573ms
+	Untracked: 2977.388ms
+
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[INFO ] [relay] log Unity client connected with ID: editor-2460-r2j1ps (relay 1.0.12-build.100)
+[INFO ] [relay] connection.established clientId=editor-2460-r2j1ps port=9001
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Worker0] Imported GUID: 8f3d19cae176b1f4abca23fc86484353 - Path: Assets/Scripts/MapGenerator.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (Import Result ID: 'ec1b1da6ed6c723d76911c844087fa9e') in 0.1112914 seconds
+Asset Pipeline Refresh (id=e9565b8457cf7dc479aed7f6f5b0f298): Total: 0.020 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+SpriteAtlasPacking completed in 0.037808 sec
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            10.336 ms
+	Integration:            1821.015 ms
+	Integration of assets:  0.015 ms
+	Thread Wait Time:       -0.002 ms
+	Total Operation Time:   1831.364 ms
+[INFO ] [relay] log Client disconnected - blocking and caching for recovery
+[WARN ] [relay] connection.lost clientId=null
+[WARN ] [relay] log Client disconnected - sessions will persist until auto-shutdown, reason: Client disconnected
+[INFO ] [relay] log Auto-shutdown timer started due to client disconnection
+[INFO ] [relay] log Auto-shutdown timer fired after 180s inactivity, shutting down: Dedicated client disconnected
+[INFO ] [relay] log Shutdown: Initiating graceful shutdown: Dedicated client disconnected
+[main 2026-12-20T07:26:39.495Z] update#setState checking for updates
+[main 2026-12-20T07:26:39.651Z] update#setState idle
+[main 2026-12-20T08:26:39.514Z] update#setState checking for updates
+[main 2026-12-20T08:26:39.663Z] update#setState idle
